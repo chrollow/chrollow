@@ -1,10 +1,10 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
-<img width="100%" src="./assets/banner.svg" alt="Donn - BSIT Graduate and Full-Stack Developer" />
+<img width="100%" src="./assets/banner.svg" alt="Donn - Fullstack Developer and Information Technology Assistant Head" />
 
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&height=50&lines=Hi+there!+I'm+Donn+%F0%9F%91%8B;BSIT+Graduate+%F0%9F%8E%93;I+build+web+%26+mobile+apps+%F0%9F%9A%80;Laravel+%E2%80%A2+React+Native+%E2%80%A2+Node.js;Linux+user+%F0%9F%90%A7;Open+to+opportunities+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&height=50&lines=Hi+there!+I'm+Donn+%F0%9F%91%8B;BSIT+Degree+Holder+%E2%80%A2+Class+2022-2026+%F0%9F%8E%93;Fullstack+Developer+%F0%9F%92%BB;Information+Technology+Assistant+Head+%F0%9F%9B%A0%EF%B8%8F;I+build+web+%26+mobile+apps+%F0%9F%9A%80;Laravel+%E2%80%A2+React+Native+%E2%80%A2+Node.js;Linux+user+%F0%9F%90%A7;Open+to+opportunities+%E2%9C%A8" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -31,8 +31,8 @@
 
 ```js
 const donn = {
-  role: "Full-Stack Developer",
-  education: "BS Information Technology",
+  role: "Fullstack Developer & Information Technology Assistant Head",
+  education: "BSIT Degree Holder, Class 2022-2026",
   os: "Linux 🐧",
   currentlyLearning: ["Advanced Laravel", "React Native", "Python"],
   loves: ["Clean UI", "Building real products", "Solving problems"],
@@ -172,7 +172,7 @@ const donn = {
 <br/>
 
 - ☕ Powered by coffee and curiosity
-- 🎓 Fresh BSIT graduate, ready to build
+- 🎓 BSIT degree holder (Class 2022-2026), ready to build
 - 🐧 Linux is my home turf
 - ✨ I love turning messy ideas into clean interfaces
 - 🌙 Dark mode is the only mode
